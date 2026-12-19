@@ -31,6 +31,7 @@ The demonstration photograph and prototype artwork come from the [University of 
 | ruoyu-wen.webp | [Ruoyu Wen](https://playerinmetaverse.tech/about.html) |
 | kongmeng-liew.webp | [Kongmeng Liew](https://www.canterbury.ac.nz/about-uc/contact-us/staff-directory/kongmeng-liew) |
 | dwain-allan.webp | [Dwain Allan](https://profiles.canterbury.ac.nz/dwain-allan) |
+| george-stamou.webp | [George Stamou on ResearchGate](https://www.researchgate.net/profile/George-Stamou) |
 | maryam-siah.webp | [Maryam Siah](https://empathiccomputing.org/team/maryam-siah/) |
 | aeryn-dunmore.webp | [Aeryn Dunmore](https://empathiccomputing.org/team/aeryn-dunmore/) |
 | elliott-wen.webp | [Elliott Wen](https://www.elliottwen.info/) |
