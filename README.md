@@ -29,7 +29,6 @@ The demonstration photograph and prototype artwork come from the [University of 
 | simon-hoermann.webp | [Simon Hoermann](https://profiles.canterbury.ac.nz/simon-hoermann) |
 | zhuang-chang.webp | [Zhuang Chang](https://empathiccomputing.org/team/zhuang-chang/) |
 | ruoyu-wen.webp | [Ruoyu Wen](https://playerinmetaverse.tech/about.html) |
-| kongmeng-liew.webp | [Kongmeng Liew](https://www.canterbury.ac.nz/about-uc/contact-us/staff-directory/kongmeng-liew) |
 | dwain-allan.webp | [Dwain Allan](https://profiles.canterbury.ac.nz/dwain-allan) |
 | george-stamou.webp | [George Stamou on ResearchGate](https://www.researchgate.net/profile/George-Stamou) |
 | maryam-siah.webp | [Maryam Siah](https://empathiccomputing.org/team/maryam-siah/) |
@@ -41,7 +40,7 @@ The demonstration photograph and prototype artwork come from the [University of 
 | benjamin-lok.webp | [Benjamin Lok](https://scholar.google.com/citations?user=QclQnxIAAAAJ&hl=en) |
 | elisabeth-andre.webp | [Elisabeth André](https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/hcm/team/andre/) |
 
-The Empathic Computing Lab portraits are from the [team directory](https://empathiccomputing.org/our-team/) or individual profiles. Canterbury portraits come from staff profiles, including [Kongmeng Liew’s staff photograph](https://www.canterbury.ac.nz/content/dam/uoc-main-site/images/3-people-images/profiles/staff-profiles/kongmeng-liew.jpg). Derek Orbaugh’s portrait comes from his Breaking the Surface speaker biography. The University of Aizu and University of Augsburg supplied the faculty portraits on their public profiles. Woontack Woo’s illustrated portrait and Benjamin Lok’s photograph come from their Google Scholar profiles. Other portraits come from the researchers’ own websites.
+The Empathic Computing Lab portraits are from the [team directory](https://empathiccomputing.org/our-team/) or individual profiles. Canterbury portraits come from staff profiles. Derek Orbaugh’s portrait comes from his Breaking the Surface speaker biography. The University of Aizu and University of Augsburg supplied the faculty portraits on their public profiles. Woontack Woo’s illustrated portrait and Benjamin Lok’s photograph come from their Google Scholar profiles. Other portraits come from the researchers’ own websites.
 
 DM Sans, Fraunces and Caveat are self-hosted Fontsource variable fonts. Their SIL Open Font Licences are in [assets/fonts](assets/fonts/). The SVG mark is a new design for this site.
 
