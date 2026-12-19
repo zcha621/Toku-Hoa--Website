@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf1">
+  <meta name="description" content="Meet the researchers exploring how an AI companion could fit into the everyday lives of young men in Aotearoa New Zealand. Discover the Tōku Hoa prototype and 14-day study.">
+  <title>Tōku hoa | AI and young men’s wellbeing in Aotearoa</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/coast.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#home" aria-label="Tōku Hoa home"><img src="assets/mark.svg" width="53" height="49" alt=""><span lang="mi">Tōku Hoa</span></a>
+      <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#research">Our research</a>
+        <a href="#people">Our people</a>
+        <a href="#publications">Publications</a>
+        <a class="btn" href="#contact">Contact us <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" aria-label="Introduction">
+      <div class="wrap hero">
+        <div>
+          <h1 lang="mi">Tōku hoa</h1>
+          <div class="translation">My friend
+            <svg aria-hidden="true" viewBox="0 0 200 16"><path fill="#ed794b" d="M2 13Q61 -2 149 2Q218 6 190 9C124 5 75 7 6 16Z"/></svg>
+          </div>
+          <p>Exploring how an AI companion could support the everyday wellbeing of young men in Aotearoa New Zealand.</p>
+          <a class="btn" href="#about">Explore the project <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 26C220 65 429 49 650 27S1110 -7 1440 36V60H0Z"/></svg>
+    </section>
+    <section class="wrap split block" id="about">
+      <div>
+        <p class="label">About the project</p>
+        <h2>A companion for everyday life</h2>
+        <p>What would you want a digital friend to ask at the end of a long day? And when would you rather it stayed quiet?</p>
+        <p>Tōku Hoa means “my friend” in te reo Māori. Led by the University of Auckland, the project brings young men, clinicians, designers and engineers together to explore those questions.</p>
+        <p>Our Android prototype pairs a phone with a smartwatch. People can set a goal, check in on their mood and reflect in a journal. In some versions, they can also talk or type to a digital character.</p>
+        <a class="text-link" href="#screens">See the prototype <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+      <figure class="picture">
+        <svg class="rays" viewBox="0 0 74 74" aria-hidden="true"><path d="M17 41Q35 19 46 12M30 59L62 52M5 27L12 3" stroke="#f17d4e" stroke-width="6" stroke-linecap="round" fill="none"/></svg>
+        <button class="photo" data-gallery="0" aria-label="Enlarge the photo of Kunal Gupta demonstrating Tōku Hoa">
+          <img src="assets/demonstration.jpg" alt="Dr Kunal Gupta holds a phone showing the companion’s face" width="1024" height="576">
+          <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+        </button>
+        <figcaption>Dr Kunal Gupta with Tōku Hoa. <a href="https://www.auckland.ac.nz/en/news/2026/01/14/researcher-training-AI-to-detect-depression-earlier.html">University of Auckland</a></figcaption>
+      </figure>
+    </section>
+    <section id="screens" class="wrap block" aria-labelledby="screens-title">
+      <p class="label">Inside Tōku Hoa</p>
+      <h2 id="screens-title">From a check-in to a weekly view</h2>
+      <div class="screens">
+        <article>
+          <h3>Android app</h3>
+          <p>Participants choose how they feel on the Today screen. They can add more detail before saving a check-in.</p>
+          <button data-gallery="1" class="capture" aria-label="Enlarge the Android mood check-in">
+            <img src="assets/android-check-in.webp" loading="lazy" width="1058" height="1000" alt="The Android app offers eight mood choices, with none selected.">
+          </button>
+          <button class="text-link" data-gallery="1">View check-in <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+        </article>
+        <article>
+          <h3>Researcher dashboard</h3>
+          <p>Researchers can review mood entries alongside goals and watch summaries.</p>
+          <button data-gallery="2" class="capture" aria-label="Enlarge the weekly dashboard with fictional data">
+            <img src="assets/dashboard-week.webp" loading="lazy" width="1581" height="1361" alt="Example weekly dashboard with heart rate, steps, stress estimates, sleep, goals and mood entries.">
+          </button>
+          <button class="text-link" data-gallery="3">View study overview <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+        </article>
+      </div>
+    </section>
+    <section id="research" class="tint">
+      <div class="wrap block">
+        <p class="label">Our research</p>
+        <h2>What makes a check-in helpful?</h2>
+        <div class="topics">
+          <article>
+            <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M32 29H18L8 37l1-10a8 8 0 0 1-5-8v-5a8 8 0 0 1 8-8h19a8 8 0 0 1 8 8v7"/><path d="M30 21h11a7 7 0 0 1 7 7v6a7 7 0 0 1-4 6l1 7-9-6h-6a7 7 0 0 1-7-7v-6a7 7 0 0 1 7-7Z" fill="#ffe0b0"/><path d="M14 16h1m6 0h1m6 0h1"/></svg>
+            <h3>Designing together</h3>
+            <p>Young men help shape the companion’s voice and personality. In Ōtautahi Christchurch, Māori clinicians and youth workers have also explored designs for rangatahi tāne. <a href="https://www.auckland.ac.nz/assets/auckland-bioengineering-institute/our-research/research-participation/designing-an-empathic-virtual-agent-for-mental-health/abi%20Participant%20Information%20Sheet%20-%20Young%20Men%20-%20Maryam%20Siah.pdf">Co-design research</a> asks what feels personal and what feels intrusive.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="9" y="10" width="34" height="32" rx="9" fill="#ffe0b0"/><path d="m16 10 2-7h16l2 7M16 42l2 7h16l2-7M4 27h13l4-9 7 16 4-7h16"/></svg>
+            <h3>Reading the signals</h3>
+            <p>A faster heartbeat could mean a tough day or a run to catch the bus. We study how activity, heart rate and a person’s own account can give a conversation more context.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22"/><circle cx="26" cy="26" r="14" fill="#ffe0b0"/><path d="m19 26 5 5 10-11"/></svg>
+            <h3>Working towards a goal</h3>
+            <p>Can a conversation help someone adjust a plan when life gets in the way? We compare different ways to set goals, record progress and reflect on the next step.</p>
+          </article>
+        </div>
+        <div class="study split">
+          <div>
+            <p class="label">The 14-day study</p>
+            <h2>Three versions of Tōku Hoa</h2>
+            <p>Researchers at the University of Canterbury and the University of Auckland designed this study to explore how male university students aged 18–29 use the app in daily life.</p>
+            <p>Everyone uses a study phone and watch. Participants are randomly assigned to one of three groups. Only the third group’s companion can use watch data in conversation. The study looks at feasibility and user experience. It does not test clinical treatment.</p>
+          </div>
+          <div>
+            <details open><summary>What changes between groups?</summary>
+              <ol>
+                <li><strong>Goal tracking.</strong> Participants plan their day and respond to scheduled check-ins.</li>
+                <li><strong>With a companion.</strong> The AI can draw on goals, journal entries, mood logs and earlier conversations.</li>
+                <li><strong>With watch context.</strong> The companion can also use activity and heart-rate summaries. Participants can correct its assumptions.</li>
+              </ol>
+            </details>
+            <details><summary>What happens over the two weeks?</summary>
+              <p>Participants meet a counsellor to choose up to three everyday goals. They use the app in their usual routines, complete questionnaires after one and two weeks, then review their goals and discuss the experience in an interview.</p>
+            </details>
+            <details><summary>How does the technology work?</summary>
+              <p>The watch sends sensor readings to the Android phone. The companion brings together a Unity character, a language model and speech tools so people can talk or type. A person can skip a check-in or change the subject.</p>
+              <p>The wider platform includes a video meeting room for conversations with a counsellor and a dashboard for authorised researchers to review study activity.</p>
+            </details>
+            <details><summary>How do consent and privacy work?</summary>
+              <p>Participation is voluntary. Participants may skip questions or withdraw. Recording and transcription require separate permission. Researchers use participant codes, keep identifying records separately and remove identifying details from published findings.</p>
+              <p>Study records are confidential. The University of Canterbury manages the research data. The University of Auckland hosts the platform. Study logs are reviewed periodically, with no live monitoring.</p>
+              <p>University of Canterbury Human Research Ethics Committee reference <strong>HREC 2026/93</strong>.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="people" class="wrap block">
+      <div class="group-head">
+        <div><p class="label">Our people</p><h2>Meet the team</h2></div>
+        <div class="filters" role="group" aria-label="Filter team members and collaborators">
+          <button aria-pressed="true" data-filter="all">All</button>
+          <button aria-pressed="false" data-filter="ak">Auckland</button>
+          <button aria-pressed="false" data-filter="uc">Canterbury</button>
+          <button aria-pressed="false" data-filter="collab">Collaborators</button>
+        </div>
+      </div>
+      <p class="intro">Researchers and contributors across the programme, from early design work to the two-site study.</p>
+      <div class="people">
+        <a href="https://empathiccomputing.org/team/mark-billinghurst/" data-campus="ak">
+          <img src="assets/people/mark-billinghurst.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Mark Billinghurst <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Project lead</span>
+          <small>University of Auckland</small>
+        </a>
+        <a href="https://empathiccomputing.org/team/kunal-gupta/" data-campus="ak">
+          <img src="assets/people/kunal-gupta.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Kunal Gupta <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>AI companion and wearables</span>
+          <small>University of Auckland</small>
+        </a>
+        <a href="https://profiles.canterbury.ac.nz/tham-piumsomboon" data-campus="uc">
+          <img src="assets/people/tham-piumsomboon.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Thammathip Piumsomboon <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Human–computer interaction</span>
+          <small>University of Canterbury</small>
+        </a>
+        <a href="https://profiles.canterbury.ac.nz/simon-hoermann" data-campus="uc">
+          <img src="assets/people/simon-hoermann.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Simon Hoermann <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Digital health and study design</span>
+          <small>University of Canterbury</small>
+        </a>
+        <a href="https://empathiccomputing.org/team/zhuang-chang/" data-campus="ak">
+          <img src="assets/people/zhuang-chang.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Zhuang Chang <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Platform and virtual characters</span>
+          <small>University of Auckland</small>
+        </a>
+        <a href="https://playerinmetaverse.tech/about.html" data-campus="uc">
+          <img src="assets/people/ruoyu-wen.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Ruoyu Wen <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Doctoral research and study coordination</span>
+          <small>University of Canterbury</small>
+        </a>
+        <a href="https://www.canterbury.ac.nz/about-uc/contact-us/staff-directory/kongmeng-liew" data-campus="uc">
+          <img src="assets/people/kongmeng-liew.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Kongmeng Liew <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Psychology and technology use</span>
+          <small>University of Canterbury</small>
+        </a>
+        <a href="https://profiles.canterbury.ac.nz/dwain-allan" data-campus="uc">
+          <img src="assets/people/dwain-allan.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Dwain Allan <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Psychology and Māori engagement</span>
+          <small>University of Canterbury</small>
+        </a>
+        <a href="https://empathiccomputing.org/team/maryam-siah/" data-campus="ak">
+          <img src="assets/people/maryam-siah.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Maryam Siah <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Co-design and user experience<br>Master’s graduate</span>
+          <small>University of Auckland</small>
+        </a>
+        <a href="https://empathiccomputing.org/team/aeryn-dunmore/" data-campus="ak">
+          <img src="assets/people/aeryn-dunmore.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Aeryn Dunmore <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Multimodal emotion recognition<br>PhD student</span>
+          <small>University of Auckland</small>
+        </a>
+        <a href="https://www.elliottwen.info/" data-campus="ak">
+          <img src="assets/people/elliott-wen.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Elliott Wen <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Speech and emotion research</span>
+          <small>University of Auckland</small>
+        </a>
+        <a href="https://www.linkedin.com/in/derek-orbaugh/" data-campus="ak">
+          <img src="assets/people/derek-orbaugh.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Derek Orbaugh <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Platform development<br>Former postdoctoral researcher</span>
+          <small>University of Auckland</small>
+        </a>
+      </div>
+      <div id="collaborators" class="people">
+        <h3 class="collab-heading">International collaborators</h3>
+        <a href="https://u-aizu.ac.jp/research/faculty/detail?cd=90162&amp;lng=en" data-campus="collab">
+          <img src="assets/people/alaeddin-nassani.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Alaeddin Nassani <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Embodied agents and peer support</span>
+          <small>University of Aizu</small>
+        </a>
+        <a href="https://scholar.google.com/citations?user=s3Z4Q1oAAAAJ&amp;hl=en" data-campus="collab">
+          <img src="assets/people/woontack-woo.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Woontack Woo <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Augmented and virtual reality</span>
+          <small>KAIST</small>
+        </a>
+        <a href="https://scholar.google.com/citations?user=QclQnxIAAAAJ&amp;hl=en" data-campus="collab">
+          <img src="assets/people/benjamin-lok.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Benjamin Lok <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Virtual humans and virtual patients</span>
+          <small>University of Florida</small>
+        </a>
+        <a href="https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/hcm/team/andre/" data-campus="collab">
+          <img src="assets/people/elisabeth-andre.webp" width="160" height="160" alt="" loading="lazy">
+          <h3>Elisabeth André <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></h3>
+          <span>Human-centred artificial intelligence</span>
+          <small>University of Augsburg</small>
+        </a>
+      </div>
+    </section>
+    <section id="publications" class="block">
+      <div class="wrap">
+        <p class="label">Publications</p>
+        <h2>Research publications</h2>
+        <div class="paper-tools" hidden>
+          <label class="search-field">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="paper-search" type="search" aria-label="Search publications by title, author or venue" placeholder="Search by title, author or venue" autocomplete="off">
+          </label>
+          <select id="paper-year" aria-label="Publication year">
+            <option value="">All years</option>
+            <option>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+            <option>2023</option>
+          </select>
+          <p class="paper-status"><span id="paper-count" role="status"></span>
+            <button type="button" id="clear-papers" hidden>Clear filters</button>
+          </p>
+        </div>
+        <div id="publication-list" class="papers">
+          <a href="https://www.ieeeismar.net/2026/posters/#:~:text=If%20Today%20Were%20a%20Place">
+            <span>2026</span>
+            <div>
+              <h3>“If Today Were a Place”: Designing Agent-Guided Journaling for AI-Generated Reflective Virtual Spaces</h3>
+              <small>Ruoyu Wen, Daksitha Senel Withanage Don, Xiaohan Wei, Binyang Han, Niklas Heimerl, Simon Hoermann, Elisabeth André, Alaeddin Nassani, Mark Billinghurst, Thammathip Piumsomboon</small>
+              <small class="venue">IEEE ISMAR Adjunct · Poster P4196</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3817039">
+            <span>2026</span>
+            <div>
+              <h3>“When I see Jodie, I feel relaxed”: Examining the Impact of a Virtual Supporter in Remote Psychotherapy</h3>
+              <small>Jiashuo Cao, Chen Li, Wujie Gao, Simon Hoermann, Nilufar Baghaei, Mark Billinghurst</small>
+              <small class="venue">Proceedings of the ACM on Human-Computer Interaction · CSCW</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1080/10447318.2026.2719171">
+            <span>2026</span>
+            <div>
+              <h3>I Made the Choice, Did I? Exploring the Influence of Goal-Directed AI on Human Decision-Making</h3>
+              <small>Ruoyu Wen, Jiashuo Cao, Kunal Gupta, Simon Hoermann, Mark Billinghurst, Alaeddin Nassani, Nilufar Baghaei, Dwain Allan, Thammathip Piumsomboon</small>
+              <small class="venue">International Journal of Human–Computer Interaction</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/tvcg.2026.3679103">
+            <span>2026</span>
+            <div>
+              <h3>Exploring Mediation by an Embodied Virtual Agent in Immersive Triadic Collaborative Decision-Making</h3>
+              <small>Binyang Han, Ze Dong, Jingjing Zhang, Ruoyu Wen, Tatsunori Hirai, Adrian Clark, Thammathip Piumsomboon</small>
+              <small class="venue">IEEE Transactions on Visualization and Computer Graphics</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3772318.3791324">
+            <span>2026</span>
+            <div>
+              <h3>AI of Oz: Enhancing Wizard of Oz Studies in HCI with AI Assistance for Human Moderation</h3>
+              <small>Ruoyu Wen, Kunal Gupta, Kekayan Nanthakumar, Binyang Han, Simon Hoermann, Mark Billinghurst, Alaeddin Nassani, D. D. Allan, Thammathip Piumsomboon</small>
+              <small class="venue">ACM CHI</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3772363.3798645">
+            <span>2026</span>
+            <div>
+              <h3>Agents Look Cooperative, Not Credible: Nonverbal Cues and the Credibility Gap in Human-Agent Teams</h3>
+              <small>Mamehgol Yousefi, Ahmad Shahi, Ruoyu Wen, Mos Sharifi, Alvaro J Jorge Romera, Simon Hoermann, Thammathip Piumsomboon</small>
+              <small class="venue">ACM CHI Extended Abstracts</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3742413.3789067">
+            <span>2026</span>
+            <div>
+              <h3>From Prompt to Presence: Co-Creating Personalised Emotional Sanctuaries in VR with Generative AI</h3>
+              <small>Ruoyu Wen, Kunal Gupta, Simon Hoermann, Mark Billinghurst, Alaeddin Nassani, Thammathip Piumsomboon</small>
+              <small class="venue">ACM Intelligent User Interfaces (IUI)</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.2196/79954">
+            <span>2026</span>
+            <div>
+              <h3>Digital Humans for Depression Assessment and Intervention Support: Scoping Review</h3>
+              <small>Jiashuo Cao, Wujie Gao, Ruoyu Wen, Chen Li, Simon Hoermann, Nilufar Baghaei, Mark Billinghurst</small>
+              <small class="venue">JMIR Mental Health</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/IVCNZ67716.2025.11281823">
+            <span>2025</span>
+            <div>
+              <h3>Empathic Risk Companion: Multimodal Vision–Language Fusion with Emotion Prediction Error for Decision Support</h3>
+              <small>Mamehgol Yousefi, Ahmad Shahi, Mos Sharifi, Alvaro Romera, Simon Hoermann, Thammathip Piumsomboon</small>
+              <small class="venue">Image and Vision Computing New Zealand (IVCNZ)</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/TVCG.2025.3616749">
+            <span>2025</span>
+            <div>
+              <h3>HAT Swapping: Virtual Agents as Stand-Ins for Absent Human Instructors in Virtual Training</h3>
+              <small>Jingjing Zhang, Binyang Han, Ze Dong, Jack Topliss, Mamehgol Yousefi, Gun A. Lee, Simon Hoermann, Wendy Zhang, Thammathip Piumsomboon</small>
+              <small class="venue">IEEE Transactions on Visualization and Computer Graphics</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3716553.3750776">
+            <span>2025</span>
+            <div>
+              <h3>Team Dynamics in Human-AI Collaboration: Effects on Confidence, Satisfaction, and Accountability</h3>
+              <small>Mamehgol Yousefi, Ahmad Shahi, Mos Sharifi, Alvaro J Jorge Romera, Simon Hoermann, Thammathip Piumsomboon</small>
+              <small class="venue">ACM International Conference on Multimodal Interaction (ICMI)</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/ISMAR-Adjunct68609.2025.00212">
+            <span>2025</span>
+            <div>
+              <h3>GenLinguaScape: Enabling User-Defined VR Scenarios for Communicative Language Practice</h3>
+              <small>Ruoyu Wen, Qiaomin Li, Wei Pu, Rui Mu, Alaeddin Nassani, Simon Hoermann, Mark Billinghurst, Thammathip Piumsomboon</small>
+              <small class="venue">IEEE ISMAR Adjunct</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/acii67994.2025.11772169">
+            <span>2025</span>
+            <div>
+              <h3>Investigating AI in Peer Support via Multi-Module System-Driven Embodied Conversational Agents</h3>
+              <small>Ruoyu Wen, Xiaoli Wu, Kunal Gupta, Simon Hoermann, Mark Billinghurst, Alaeddin Nassani, Dwain Allan, Thammathip Piumsomboon</small>
+              <small class="venue">International Conference on Affective Computing and Intelligent Interaction (ACII)</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3721257.3734024">
+            <span>2025</span>
+            <div>
+              <h3>Blooming Resonant Tea: A Multisensory Dining Experience with Dynamic Visuals and Music</h3>
+              <small>Weijen Chen, Kao-Hua Liu, Jiashuo Cao, Youichi Kamiyama, Sohei Wakisaka, Stefano Citi, Mark Billinghurst, Yun Suen Pai, Kouta Minamizawa</small>
+              <small class="venue">ACM SIGGRAPH Emerging Technologies</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/TAFFC.2025.3562559">
+            <span>2025</span>
+            <div>
+              <h3>CoAffinity: A Multimodal Dataset for Cognitive Load and Affect Assessment in Remote Collaboration</h3>
+              <small>Tamil Selvan Gunasekaran, Kunal Gupta, Yun Suen Pai, Huidong Bai, Mark Billinghurst</small>
+              <small class="venue">IEEE Transactions on Affective Computing</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3706599.3719896">
+            <span>2025</span>
+            <div>
+              <h3>Exploring Emotional Memory Encoding and Recall in Virtual Reality</h3>
+              <small>Kunal Gupta, Samhar Aeron, Jiuzhou Zhao, Jamila Abouelenin, Yun Suen Pai, Mark Billinghurst</small>
+              <small class="venue">ACM CHI Extended Abstracts</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3706599.3720086">
+            <span>2025</span>
+            <div>
+              <h3>“Can I have my friend attending with me?”: Design Implications for Using Virtual Supporters in Remote Psychotherapy</h3>
+              <small>Jiashuo Cao, Yun Suen Pai, Chen Li, Simon Hoermann, Mark Billinghurst</small>
+              <small class="venue">ACM CHI Extended Abstracts</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3706599.3719877">
+            <span>2025</span>
+            <div>
+              <h3>Adaptive Learning Companions: Enhancing Education with Biosignal-Driven Digital Human</h3>
+              <small>Alaeddin Nassani, John Blake, Julian Villegas</small>
+              <small class="venue">ACM CHI Extended Abstracts</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1007/978-981-96-6588-4_25">
+            <span>2025</span>
+            <div>
+              <h3>Evaluating the Effects of Prompt Perturbation on Bias and Hallucination in Large Language Models</h3>
+              <small>Mamehgol Yousefi, Ahmad Shahi, Mos Sharifi, Alvaro Romera, Simon Hoermann, Tham Piumsomboon</small>
+              <small class="venue">Neural Information Processing · ICONIP 2024</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1080/10447318.2024.2435694">
+            <span>2024</span>
+            <div>
+              <h3>Exploring the Effects of Mixed Reality Agents’ Locomotion and Postures on Social Perception Through a Board Game</h3>
+              <small>Zhuang Chang, Jiashuo Cao, Kunal Gupta, Huidong Bai, Mark Billinghurst</small>
+              <small class="venue">International Journal of Human–Computer Interaction</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3726986.3727014">
+            <span>2024</span>
+            <div>
+              <h3>Large Language Models for Automatic Detection of Sensitive Topics</h3>
+              <small>Ruoyu Wen, Stephanie Crowe, Kunal Gupta, Xinyue Li, Mark Billinghurst, Simon Hoermann, D. D. Allan, Alaeddin Nassani, Thammathip Piumsomboon</small>
+              <small class="venue">OzCHI</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/ismar-adjunct64951.2024.00070">
+            <span>2024</span>
+            <div>
+              <h3>Explorations in Designing Virtual Environments for Remote Counselling</h3>
+              <small>Jiashuo Cao, Wujie Gao, Yun Suen Pai, Simon Hoermann, Chen Li, Nilufar Baghaei, Mark Billinghurst</small>
+              <small class="venue">IEEE ISMAR Adjunct</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.3389/frvir.2024.1386460">
+            <span>2024</span>
+            <div>
+              <h3>Advancing prosociality in extended reality: systematic review of the use of embodied virtual agents to trigger prosocial behaviour in extended reality</h3>
+              <small>Mamehgol Yousefi, Stephanie Elena Crowe, Simon Hoermann, Mos Sharifi, Alvaro Romera, Ahmad Shahi, Thammathip Piumsomboon</small>
+              <small class="venue">Frontiers in Virtual Reality</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3613905.3648109">
+            <span>2024</span>
+            <div>
+              <h3>Listen to the Sword: Using Breathing and Spatial Audio for Wuxia Narratives</h3>
+              <small>Ruoyu Wen, Jiashuo Cao, Mark Billinghurst, Thammathip Piumsomboon</small>
+              <small class="venue">ACM CHI Extended Abstracts</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3661790.3661791">
+            <span>2024</span>
+            <div>
+              <h3>EMiRAs-Empathic Mixed Reality Agents</h3>
+              <small>Zhuang Chang, Yun Suen Pai, Jiashuo Cao, Kunal Gupta, Mark Billinghurst</small>
+              <small class="venue">3rd Empathy-Centric Design Workshop</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3613905.3650766">
+            <span>2024</span>
+            <div>
+              <h3>Virtual Triplets: A Mixed Modal Synchronous and Asynchronous Collaboration with Human-Agent Interaction in Virtual Reality</h3>
+              <small>Jingjing Zhang, Binyang Han, Ze Dong, Ruoyu Wen, Gun A. Lee, Simon Hoermann, Wendy Zhang, Thammathip Piumsomboon</small>
+              <small class="venue">ACM CHI Extended Abstracts</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1109/vrw62533.2024.00159">
+            <span>2024</span>
+            <div>
+              <h3>The Impact of Virtual Agent Locomotion and Postures on Social Perception and Brain Activity in MR</h3>
+              <small>Zhuang Chang, Jiashuo Cao, Kunal Gupta, Huidong Bai, Mark Billinghurst</small>
+              <small class="venue">IEEE VR Workshops</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.3389/frvir.2024.1284696">
+            <span>2024</span>
+            <div>
+              <h3>Interactions with virtual therapists during motor rehabilitation in immersive virtual environments: a systematic review</h3>
+              <small>Stephanie Elena Crowe, Mamehgol Yousefi, Bahareh Shahri, Thammathip Piumsomboon, Simon Hoermann</small>
+              <small class="venue">Frontiers in Virtual Reality</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+          <a href="https://doi.org/10.1145/3544548.3581162">
+            <span>2023</span>
+            <div>
+              <h3>Wish You Were Here: Mental and Physiological Effects of Remote Music Collaboration in Mixed Reality</h3>
+              <small>Ruben Schlagowski, Dariia Nazarenko, Yekta Can, Kunal Gupta, Silvan Mertes, Mark Billinghurst, Elisabeth André</small>
+              <small class="venue">ACM CHI</small>
+            </div>
+            <svg class="icon" aria-hidden="true"><use href="#ne"/></svg>
+          </a>
+        </div>
+        <button type="button" class="btn" id="show-papers" aria-controls="publication-list" aria-expanded="false" hidden>Show all publications</button>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="label">Contact us</p>
+          <h2>Get in touch</h2>
+          <p>Please keep health information out of email.</p>
+        </div>
+        <div class="contacts">
+          <span>Project enquiries · Professor Mark Billinghurst</span>
+          <a href="mailto:mark.billinghurst@auckland.ac.nz">mark.billinghurst@auckland.ac.nz <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
+        </div>
+      </div>
+      <div class="fine">
+        <p>Tōku Hoa is a non-commercial research prototype. It does not provide diagnosis, treatment, mental health advice or crisis support.</p>
+        <p>Led by the <a href="https://empathiccomputing.org/">Empathic Computing Lab</a> at the University of Auckland, with support from the <a href="https://www.mbie.govt.nz/science-and-technology/science-and-innovation/funding-information-and-opportunities/investment-funds/catalyst-fund/funded-projects/catalyst-strategic-investment-in-health-related-a-i-research-in-partnership-with-soul-machines">MBIE Catalyst Strategic fund</a>.</p>
+        <a class="top" href="#home" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-label="Prototype gallery" id="gallery">
+    <div class="viewer">
+      <button class="round close" aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+      <figure>
+        <img src="assets/demonstration.jpg" alt="Kunal Gupta demonstrating the digital character on a phone">
+        <figcaption>Dr Kunal Gupta talks to the digital companion.</figcaption>
+      </figure>
+      <figure class="screen-shot" hidden>
+        <img src="assets/android-check-in.webp" alt="Eight choices on the Android app’s mood selector, from Bad to Neutral.">
+        <figcaption>The mood check-in on the Android app’s Today screen.</figcaption>
+      </figure>
+      <figure class="screen-shot" hidden>
+        <img src="assets/dashboard-week.webp" alt="A weekly dashboard comparing mood entries, completed goals and smartwatch summaries by day.">
+        <figcaption>Weekly overview in the researcher dashboard. All values are fictional.</figcaption>
+      </figure>
+      <figure class="screen-shot" hidden>
+        <img src="assets/dashboard-study.webp" alt="A sample study with six fictional accounts across three groups in the researcher dashboard.">
+        <figcaption>Study overview in the researcher dashboard. All accounts and assignments are fictional.</figcaption>
+      </figure>
+      <figure hidden>
+        <img src="assets/prototype.jpg" alt="Early designs showing daily goals, mood check-ins and watch data">
+        <figcaption>Early prototype screens for setting goals and reviewing a day.</figcaption>
+      </figure>
+      <div class="controls">
+        <a href="https://www.auckland.ac.nz/en/news/2026/01/14/researcher-training-AI-to-detect-depression-earlier.html">University of Auckland</a>
+        <button class="prev round" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        <output aria-live="polite"></output>
+        <button class="next round" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
