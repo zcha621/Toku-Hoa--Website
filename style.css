@@ -136,6 +136,9 @@ details[open] summary::after {content: '−'}
 .intro {max-width: 620px; margin-top: 1.15em}
 .people {display: grid; grid-template-columns: repeat(4,1fr); gap: 3em 1.3em; margin-top: 3em}
 .people a {text-align: center; text-decoration: none; color: var(--body); font-size: .91em}
+.member-links {text-align: center}
+.member-links > a:first-child {display: block}
+.member-links .thesis-link {display: inline-block; margin-top: .35em; color: var(--teal); font-weight: 650; text-decoration: underline}
 .people img {border-radius: 50%; margin: 0 auto 1.25em; width: min(74%,175px); height: auto; aspect-ratio: 1; transition: transform .25s}
 .people a:hover img {transform: translateY(-5px)}
 .people a:hover h3,.papers a:hover h3 {color: var(--teal); text-decoration: underline; text-underline-offset: .2em}
