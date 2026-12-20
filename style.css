@@ -109,7 +109,7 @@ h1 {font-size: clamp(88px,8.2vw,146px); line-height: 1.05; letter-spacing: -.052
 .photo span {position: absolute; bottom: 16px; right: 16px; background: var(--paper); color: var(--ink)}
 .picture figcaption {margin-top: 10px; font-size: 14px; text-align: center}
 .tint {background: #e8f3ed}
-.topics {display: grid; grid-template-columns: repeat(3,1fr); gap: 5%; padding-block: 3em 4em}
+.topics {display: grid; grid-template-columns: repeat(2,1fr); gap: 2.5em 8%; padding-block: 3em 4em}
 .topics svg {width: 54px; fill: none; stroke: var(--teal); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; margin-bottom: .7em}
 .topics p {margin-top: .7em}
 .study {align-items: start; padding-top: 4em; border-top: 1px solid var(--line)}
@@ -134,13 +134,15 @@ details[open] summary::after {content: '−'}
 .filters button[aria-pressed=true] {background: var(--teal); color: white; border-color: var(--teal)}
 .filters button:hover {border-color: var(--teal)}
 .intro {max-width: 620px; margin-top: 1.15em}
-.people {display: grid; grid-template-columns: repeat(4,1fr); gap: 3em 1.3em; margin-top: 3em}
+.people {display: grid; grid-template-columns: repeat(5,1fr); gap: 3em 1.3em; margin-top: 3em}
 .people a {text-align: center; text-decoration: none; color: var(--body); font-size: .91em}
 .member-links {text-align: center}
 .member-links > a:first-child {display: block}
 .member-links .thesis-link {display: inline-block; margin-top: .35em; color: var(--teal); font-weight: 650; text-decoration: underline}
-.people img {border-radius: 50%; margin: 0 auto 1.25em; width: min(74%,175px); height: auto; aspect-ratio: 1; transition: transform .25s}
-.people a:hover img {transform: translateY(-5px)}
+.people :is(img,.initials) {border-radius: 50%; margin: 0 auto 1.25em; width: min(74%,175px); height: auto; aspect-ratio: 1; transition: transform .25s}
+.people .initials {display: grid; place-items: center; background: #e8f3ed; color: var(--teal)}
+.people .initials span {font: 500 3em/1 fraunces,serif}
+.people a:hover :is(img,.initials) {transform: translateY(-5px)}
 .people a:hover h3,.papers a:hover h3 {color: var(--teal); text-decoration: underline; text-underline-offset: .2em}
 .people h3 {font-size: 1.18em; margin-bottom: .35em}
 .people .icon {width: .83em; margin-left: 3px; color: var(--teal); vertical-align: -.2em}
@@ -247,7 +249,7 @@ output {min-width: 2.6em; text-align: center}
   .topics svg {position: static; width: 44px; margin-bottom: .4em}
   .study {padding-top: 2em; gap: 14px}
   .people {grid-template-columns: 1fr 1fr; gap: 2.2em 1em; margin-top: 2em}
-  .people img {width: 85%}
+  .people :is(img,.initials) {width: 85%}
   .people a {font-size: 14px; line-height: 1.45; overflow-wrap: anywhere}
   .people h3 {font-size: 16px}
   .people small {margin-top: .4em}
@@ -279,9 +281,6 @@ output {min-width: 2.6em; text-align: center}
 @media (max-width: 720px) {
   .screens {grid-template-columns: 1fr; row-gap: 2.5em; margin-top: 1.6em}
   .screens article {display: block; grid-row: auto}
-}
-@media (min-width: 721px) and (max-width: 1150px) {
-  #collaborators {grid-template-columns: repeat(2,1fr)}
 }
 @media (max-width: 500px) {
   .filters {display: grid; grid-template-columns: repeat(2,1fr); width: 100%}

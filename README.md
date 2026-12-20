@@ -38,6 +38,7 @@ The demonstration photograph and prototype artwork come from the [University of 
 | alaeddin-nassani.webp | [Alaeddin Nassani](https://u-aizu.ac.jp/research/faculty/detail?cd=90162&lng=en) |
 | woontack-woo.webp | [Woontack Woo](https://scholar.google.com/citations?user=s3Z4Q1oAAAAJ&hl=en) |
 | benjamin-lok.webp | [Benjamin Lok](https://scholar.google.com/citations?user=QclQnxIAAAAJ&hl=en) |
+| daksitha-withanage-don.jpg | [Daksitha Senel Withanage Don](https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/hcm/team/withanage/) |
 | elisabeth-andre.webp | [Elisabeth André](https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/hcm/team/andre/) |
 
 The Empathic Computing Lab portraits are from the [team directory](https://empathiccomputing.org/our-team/) or individual profiles. Canterbury portraits come from staff profiles. Derek Orbaugh’s portrait comes from his Breaking the Surface speaker biography. The University of Aizu and University of Augsburg supplied the faculty portraits on their public profiles. Woontack Woo’s illustrated portrait and Benjamin Lok’s photograph come from their Google Scholar profiles. Other portraits come from the researchers’ own websites.
