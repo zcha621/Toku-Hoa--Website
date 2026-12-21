@@ -50,6 +50,8 @@ DM Sans, Fraunces and Caveat are self-hosted Fontsource variable fonts. Their SI
 
 The [virtual agent](assets/android-virtual-agent.webp) screenshot comes from the connected Android phone with the transcript hidden. The [interactive Track example](assets/track-week.html) uses the header and navigation from the [empty phone screen](assets/android-track.webp). Its seven days of mood logs and conversations are fictional. Bar height counts check-ins and the emoji represents the most frequent mood. To refresh [the preview](assets/track-preview.png), open the example at 1080 × 2340 CSS pixels in Chrome at device scale 1 and capture the viewport with Monday selected. The project team supplied the [smartwatch photo](assets/watch.jpg). The [weekly overview](assets/dashboard-week.webp) and [study overview](assets/dashboard-study.webp) show the project’s researcher dashboard running locally with fictional data. The dashboard examples use no live study records. Keep these captions with the screenshots if the gallery changes.
 
+The [remote therapy demonstration](assets/remote-therapy.webp) is an AI-generated adaptation of a project meeting-room screenshot. It replaces the names and camera feeds with a fictional participant and counsellor, and shows Sam as a virtual companion. Keep the demonstration label on the page and in the gallery.
+
 ## Illustration
 
 [assets/coast.webp](assets/coast.webp) is an original illustration of a fictional person made with the built-in OpenAI image generation tool and compressed for the web. It does not depict a participant.

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf1">
-  <meta name="description" content="Meet Sam, the virtual agent in the Tōku Hoa Android app. Explore research on digital humans, remote therapy and access to mental health support in Aotearoa.">
+  <meta name="description" content="Meet Sam, the virtual agent in the Tōku Hoa Android app. Explore how virtual characters could support remote therapy and widen access to mental health support in Aotearoa.">
   <title>Tōku hoa | AI and young men’s wellbeing in Aotearoa</title>
   <link rel="icon" href="assets/mark.svg">
   <link rel="preload" href="assets/coast.webp" as="image">
@@ -42,8 +42,11 @@
           <div class="translation">My friend
             <svg aria-hidden="true" viewBox="0 0 200 16"><path fill="#ed794b" d="M2 13Q61 -2 149 2Q218 6 190 9C124 5 75 7 6 16Z"/></svg>
           </div>
-          <p>Could a virtual agent on an Android phone help young men in Aotearoa New Zealand reach out for mental health support?</p>
-          <a class="btn" href="#about">Explore the Android app <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <p>From daily check-ins to remote therapy, could a digital human make it easier for young men in Aotearoa New Zealand to seek mental health support?</p>
+          <div class="hero-links">
+            <a class="btn" href="#about">Explore the Android app <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a href="#research">Remote therapy <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          </div>
         </div>
       </div>
       <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 26C220 65 429 49 650 27S1110 -7 1440 36V60H0Z"/></svg>
@@ -94,16 +97,26 @@
       <div class="wrap block">
         <p class="label">Our research</p>
         <h2>Making mental health support easier to reach</h2>
+        <article class="therapy split" id="remote-therapy" aria-labelledby="therapy-title">
+          <div>
+            <h3 id="therapy-title">A virtual companion in remote therapy</h3>
+            <p>When the nearest counsellor is a long drive away, a video call can save a trip. But how does it feel to talk about something personal through a screen?</p>
+            <p>In this demonstration, the counsellor leads the session. Sam, the digital human from the Android app, joins as a familiar face. We’re exploring whether that familiarity makes it easier to start talking.</p>
+            <p>We study how people experience <a href="https://doi.org/10.1145/3817039">a virtual supporter in therapy</a> and how the design of <a href="https://doi.org/10.1109/ismar-adjunct64951.2024.00070">virtual counselling rooms</a> shapes the conversation.</p>
+          </div>
+          <figure>
+            <button data-gallery="7" class="capture" aria-label="Enlarge the remote therapy demonstration">
+              <img src="assets/remote-therapy.webp" loading="lazy" width="1536" height="1024" alt="A participant and Sam appear in separate video tiles above the counsellor who leads the call.">
+              <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+            </button>
+            <figcaption>AI-generated demonstration with a fictional participant and counsellor.</figcaption>
+          </figure>
+        </article>
         <div class="topics">
           <article>
             <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="5" y="4" width="42" height="44" rx="10"/><circle cx="26" cy="21" r="10" fill="#ffe0b0"/><path d="M13 47v-2a13 11 0 0 1 26 0v2M22 20v1m8-1v1m-7 4q3 3 6 0"/></svg>
             <h3>Virtual characters and digital humans</h3>
             <p>How does a character’s voice or expression change what someone feels comfortable sharing? We study how people respond to a virtual character’s <a href="https://doi.org/10.1080/10447318.2024.2435694">movement and posture</a>. We’ve also reviewed how <a href="https://doi.org/10.2196/79954">digital humans</a> have been used to assess depression and support care.</p>
-          </article>
-          <article>
-            <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="3" y="10" width="33" height="32" rx="7"/><path d="m36 21 13-7v24l-13-7Z" fill="#ffe0b0"/><circle cx="19.5" cy="22" r="5"/><path d="M10 35a10 8 0 0 1 19 0"/></svg>
-            <h3>Remote therapy</h3>
-            <p>When travel makes it hard to see a counsellor, what would help someone feel at ease meeting online? We’ve explored how to design <a href="https://doi.org/10.1109/ismar-adjunct64951.2024.00070">virtual counselling rooms</a> and what it’s like to have a <a href="https://doi.org/10.1145/3817039">virtual supporter</a> join a session.</p>
           </article>
           <article>
             <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M32 29H18L8 37l1-10a8 8 0 0 1-5-8v-5a8 8 0 0 1 8-8h19a8 8 0 0 1 8 8v7"/><path d="M30 21h11a7 7 0 0 1 7 7v6a7 7 0 0 1-4 6l1 7-9-6h-6a7 7 0 0 1-7-7v-6a7 7 0 0 1 7-7Z" fill="#ffe0b0"/><path d="M14 16h1m6 0h1m6 0h1"/></svg>
@@ -630,6 +643,10 @@
       <figure hidden>
         <img src="assets/prototype.jpg" alt="Early designs showing daily goals, mood check-ins and watch data">
         <figcaption>Early prototype screens for setting goals and reviewing a day.</figcaption>
+      </figure>
+      <figure class="screen-shot" hidden>
+        <img src="assets/remote-therapy.webp" loading="lazy" alt="A counsellor leads a video call with a participant and Sam, the virtual companion.">
+        <figcaption>Remote therapy with Sam. AI-generated demonstration with fictional people.</figcaption>
       </figure>
       <div class="controls">
         <a href="https://www.auckland.ac.nz/en/news/2026/01/14/researcher-training-AI-to-detect-depression-earlier.html">University of Auckland</a>

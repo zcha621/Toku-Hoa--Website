@@ -95,6 +95,8 @@ h1 {font-size: clamp(88px,8.2vw,146px); line-height: 1.05; letter-spacing: -.052
 .translation {position: relative; width: fit-content; color: var(--teal); font: 600 clamp(48px,4.15vw,76px)/1.06 caveat,cursive; transform: rotate(-4deg); margin: .06em 0 .58em}
 .translation svg {position: absolute; width: 101%; left: 3%; bottom: -.17em; transform: rotate(2deg)}
 .hero p {max-width: min(36vw,580px); margin-bottom: 1.58em; font-size: clamp(20px,1.6vw,28px); font-weight: 500; line-height: 1.46; letter-spacing: -.013em; color: #1c3937; text-wrap: pretty}
+.hero-links {display: flex; flex-wrap: wrap; gap: 1em 1.4em; align-items: center; max-width: min(44vw,660px)}
+.hero-links a:not(.btn) {font-size: .95em; font-weight: 700; color: var(--ink)}
 .hero .btn {padding: 1.05em 1.65em; gap: 1.3em}
 .wave {position: absolute; bottom: -1px; left: 0; width: 100%; height: 4vw; color: var(--paper); pointer-events: none}
 #about {padding-top: clamp(60px,5vw,90px)}
@@ -114,7 +116,17 @@ h1 {font-size: clamp(88px,8.2vw,146px); line-height: 1.05; letter-spacing: -.052
 .phones .icon {width: 1em}
 .round {display: grid; place-items: center; border-radius: 50%; height: 44px; width: 44px; padding: 0}
 .tint {background: #e8f3ed}
-.topics {display: grid; grid-template-columns: repeat(2,1fr); gap: 2.5em 8%; padding-block: 3em 4em}
+.therapy {margin-top: 2.4em; padding-bottom: 3em; border-bottom: 1px solid var(--line); scroll-margin-top: 2em}
+.therapy h3 {font: 500 clamp(30px,2.6vw,46px)/1.12 fraunces,serif; letter-spacing: -.035em}
+.therapy h3 + p {margin-top: 1em}
+.therapy .capture {position: relative; text-align: left}
+.therapy .capture span {position: absolute; bottom: 12px; right: 12px; display: grid; place-items: center; width: 40px; height: 40px; background: var(--paper); color: var(--teal); border-radius: 50%}
+.therapy figcaption {margin-top: .8em; font-size: .82em; text-align: center}
+@media (min-width: 951px) {
+  .therapy {grid-template-columns: 1.32fr 1fr; gap: 5%}
+  .therapy figure {grid-area: 1 / 1}
+}
+.topics {display: grid; grid-template-columns: repeat(3,1fr); gap: 2.5em 5%; padding-block: 3em 4em}
 .topics svg {width: 54px; fill: none; stroke: var(--teal); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; margin-bottom: .7em}
 .topics p {margin-top: .7em}
 .study {align-items: start; padding-top: 4em; border-top: 1px solid var(--line)}
@@ -232,6 +244,9 @@ output {min-width: 2.6em; text-align: center}
   #about {gap: 0}
   #about .app-copy {display: contents}
   .phones {grid-row: 4; margin-block: 1.6em .6em}
+  .therapy {gap: 0}
+  .therapy > div {display: contents}
+  .therapy figure {grid-row: 2; margin-top: 1.4em}
   .topics {grid-template-columns: 1fr; gap: 32px; padding-bottom: 3em}
   .topics article {position: relative; padding-left: 74px}
   .topics svg {position: absolute; left: 0}
@@ -246,6 +261,7 @@ output {min-width: 2.6em; text-align: center}
   h1 {font-size: clamp(58px,16vw,92px)}
   .translation {font-size: clamp(39px,9vw,50px); margin-bottom: .55em}
   .hero p {max-width: min(93%,460px); font-size: clamp(17px,4.44vw,20px); margin-bottom: 1.2em}
+  .hero-links {max-width: 100%; gap: .85em 1.25em}
   .hero .btn {padding: .88em 1.3em; font-size: 15px}
   .wave {height: 7vw}
   .block,#about {padding-block: 54px}
