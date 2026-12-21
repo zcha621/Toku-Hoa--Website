@@ -30,6 +30,7 @@ The demonstration photograph and prototype artwork come from the [University of 
 | zhuang-chang.webp | [Zhuang Chang](https://empathiccomputing.org/team/zhuang-chang/) |
 | ruoyu-wen.webp | [Ruoyu Wen](https://playerinmetaverse.tech/about.html) |
 | dwain-allan.webp | [Dwain Allan](https://profiles.canterbury.ac.nz/dwain-allan) |
+| mau-te-rangimarie-clark.webp | [Mau Te Rangimarie Clark at 100 Māori Leaders](https://100maorileaders.com/leaders/mau-te-rangimarie-clark) |
 | george-stamou.webp | [George Stamou on ResearchGate](https://www.researchgate.net/profile/George-Stamou) |
 | maryam-siah.webp | [Maryam Siah](https://empathiccomputing.org/team/maryam-siah/) |
 | aeryn-dunmore.webp | [Aeryn Dunmore](https://empathiccomputing.org/team/aeryn-dunmore/) |

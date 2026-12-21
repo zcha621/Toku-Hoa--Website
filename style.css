@@ -129,7 +129,8 @@ details[open] summary::after {content: '−'}
 .filters {flex-wrap: wrap}
 #collaborators {row-gap: 2em}
 .people .collab-heading {grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.5em; margin: 0; font: 500 clamp(30px,2.6vw,46px)/1.12 fraunces,serif; letter-spacing: -.035em}
-.people img[src$="elisabeth-andre.webp"] {object-position: center top}
+.people img[src$="elisabeth-andre.webp"],
+.people img[src$="mau-te-rangimarie-clark.webp"] {object-position: center top}
 .filters button {border: 1px solid var(--line); border-radius: 30px; padding: .55em 1.2em; color: var(--teal); font-size: .9em; font-weight: 600}
 .filters button[aria-pressed=true] {background: var(--teal); color: white; border-color: var(--teal)}
 .filters button:hover {border-color: var(--teal)}
