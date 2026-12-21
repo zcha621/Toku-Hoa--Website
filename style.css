@@ -98,16 +98,21 @@ h1 {font-size: clamp(88px,8.2vw,146px); line-height: 1.05; letter-spacing: -.052
 .hero .btn {padding: 1.05em 1.65em; gap: 1.3em}
 .wave {position: absolute; bottom: -1px; left: 0; width: 100%; height: 4vw; color: var(--paper); pointer-events: none}
 #about {padding-top: clamp(60px,5vw,90px)}
+@media (min-width: 951px) {
+  #about {row-gap: 0; grid-template-rows: 1fr auto auto 1fr}
+  #about .app-copy {grid-row: 2}
+  #about .text-link {grid-row: 3}
+  .phones {grid-column: 2; grid-row: 1 / -1}
+}
 .text-link {display: flex; align-items: center; gap: .7em; font-weight: 700; color: var(--teal); margin-top: 1.4em; border-bottom: 2px solid currentColor}
 .text-link:hover {gap: 1em}
-.picture {position: relative}
-.rays {position: absolute; top: -37px; right: -42px; width: 70px; z-index: 1}
-.photo {display: block; position: relative; width: 100%; overflow: hidden; border-radius: 48% 48% 26px 26px / 25% 25% 26px 26px}
-.photo img {width: 100%; height: auto; aspect-ratio: 1.25; object-position: 11% center; transition: transform .45s}
-.photo:hover img {transform: scale(1.035)}
-.photo span, .round {display: grid; place-items: center; border-radius: 50%; height: 44px; width: 44px; padding: 0}
-.photo span {position: absolute; bottom: 16px; right: 16px; background: var(--paper); color: var(--ink)}
-.picture figcaption {margin-top: 10px; font-size: 14px; text-align: center}
+.phones {display: grid; grid-template-columns: 1fr 1fr; gap: 6%; width: min(100%,560px); margin: auto}
+.phones button {min-width: 0; cursor: zoom-in}
+.phones img {width: 100%; height: auto; border-radius: 12% / 5.54%; border: clamp(3px,.35vw,6px) solid #142928; box-shadow: 0 12px 26px #103e3d20; transition: transform .25s}
+.phones button:is(:hover,:focus-visible) img {transform: translateY(-4px)}
+.phones span {display: flex; align-items: center; justify-content: center; gap: .45em; margin-top: 1em; color: var(--teal); font-size: clamp(14px,1.15vw,18px); font-weight: 700}
+.phones .icon {width: 1em}
+.round {display: grid; place-items: center; border-radius: 50%; height: 44px; width: 44px; padding: 0}
 .tint {background: #e8f3ed}
 .topics {display: grid; grid-template-columns: repeat(2,1fr); gap: 2.5em 8%; padding-block: 3em 4em}
 .topics svg {width: 54px; fill: none; stroke: var(--teal); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; margin-bottom: .7em}
@@ -188,11 +193,12 @@ footer p {max-width: 26em}
 .fine p {margin: 0; max-width: 34em}
 .top {display: grid; flex: none; place-items: center; border: 1px solid #ffffff80; width: 48px; height: 48px; border-radius: 50%; transform: rotate(180deg)}
 body:has(dialog[open]) {overflow: hidden}
-dialog {padding: 0; border: 0; border-radius: 20px; width: min(900px,92vw); background: var(--paper); color: var(--body)}
+dialog {max-height: calc(100dvh - 24px); padding: 0; border: 0; border-radius: 20px; width: min(900px,92vw); background: var(--paper); color: var(--body)}
 dialog::backdrop {background: #092624ce}
-.viewer {position: relative; padding-bottom: 1em}
-.viewer img {width: 100%; max-height: 65vh; object-fit: contain; background: var(--ink)}
-.viewer figcaption {margin: 1em 1.3em .5em; font-weight: 700}
+.viewer {position: relative; display: flex; flex-direction: column; max-height: calc(100dvh - 24px); padding-bottom: 1em}
+.viewer figure:not([hidden]) {display: flex; flex-direction: column; min-height: 0}
+.viewer img {min-height: 0; width: 100%; max-height: 65vh; object-fit: contain; background: var(--ink)}
+.viewer figcaption {margin: 1em 1.3em .75em; font-weight: 700; line-height: 1.35}
 .close {position: absolute; right: 10px; top: 10px}
 .controls {padding: 0 1.3em; font-size: .88em}
 .controls a {margin-right: auto}
@@ -208,8 +214,6 @@ output {min-width: 2.6em; text-align: center}
   #home::before {background-position: 58% center; background-image: linear-gradient(90deg,#fff0dabb 10%, #fff0d9de 40%,transparent 60%),url(assets/coast.webp)}
   .split {gap: 6%}
   .people {grid-template-columns: repeat(3,1fr)}
-  .rays {width: 56px; right: -30px}
-  .photo img {aspect-ratio: 1.18}
 }
 @media (max-width: 950px) {
   :root {--bar: 72px}
@@ -225,8 +229,9 @@ output {min-width: 2.6em; text-align: center}
   h1 {font-size: 9.5vw}
   .hero p {font-size: 18px; max-width: 44vw}
   .split {grid-template-columns: 1fr; gap: 42px}
-  .picture {width: 92%; margin: auto}
-  .photo img {aspect-ratio: 1.65}
+  #about {gap: 0}
+  #about .app-copy {display: contents}
+  .phones {grid-row: 4; margin-block: 1.6em .6em}
   .topics {grid-template-columns: 1fr; gap: 32px; padding-bottom: 3em}
   .topics article {position: relative; padding-left: 74px}
   .topics svg {position: absolute; left: 0}
@@ -245,9 +250,6 @@ output {min-width: 2.6em; text-align: center}
   .wave {height: 7vw}
   .block,#about {padding-block: 54px}
   h2 {font-size: clamp(35px,8.8vw,46px)}
-  .picture {width: 100%}
-  .rays {right: -15px; top: -21px; width: 45px}
-  .photo {border-radius: 24px}
   .topics {padding-block: 2em}
   .topics article {padding-left: 0}
   .topics svg {position: static; width: 44px; margin-bottom: .4em}
@@ -268,8 +270,8 @@ output {min-width: 2.6em; text-align: center}
   .controls {gap: 7px; padding: 0 .8em}
   .viewer figcaption {margin-inline: .8em}
 }
-#screens {border-top: 1px solid var(--line); padding-top: clamp(46px,4vw,72px)}
-.screens {display: grid; grid-template-columns: 1fr 1.1fr; column-gap: 6%; margin-top: 2.2em}
+#devices {border-top: 1px solid var(--line); padding-top: clamp(46px,4vw,72px)}
+.screens {display: grid; grid-template-columns: 1.15fr 1fr; column-gap: 6%; margin-top: 2.2em}
 .screens article {display: grid; grid-template-rows: subgrid; grid-row: span 4}
 .screens p {margin: .55em 0 1.4em}
 .capture {display: block; align-self: center; width: 100%; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; cursor: zoom-in; box-shadow: 0 12px 25px #103e3d0b}
@@ -280,6 +282,8 @@ output {min-width: 2.6em; text-align: center}
 #about .text-link {width: fit-content; text-decoration: none}
 .viewer .close {z-index: 1}
 .viewer .screen-shot img {background: #edf3f0}
+dialog:has(.phone-shot:not([hidden])) {width: min(480px,94vw)}
+.viewer .phone-shot img {max-height: 72dvh}
 .viewer:has(.screen-shot:not([hidden])) {padding-top: 60px}
 .viewer:has(.screen-shot:not([hidden])) .close {top: 8px}
 @media (max-width: 720px) {

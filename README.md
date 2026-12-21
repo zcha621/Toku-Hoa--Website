@@ -48,7 +48,7 @@ The Empathic Computing Lab portraits are from the [team directory](https://empat
 
 DM Sans, Fraunces and Caveat are self-hosted Fontsource variable fonts. Their SIL Open Font Licences are in [assets/fonts](assets/fonts/). The SVG mark is a new design for this site.
 
-The [Android check-in](assets/android-check-in.webp) was captured from the connected phone. Only the unfilled mood selector is shown. The [weekly overview](assets/dashboard-week.webp) and [study overview](assets/dashboard-study.webp) show the project’s researcher dashboard running locally with fictional data. No live study records were used. Keep these captions with the screenshots if the gallery changes.
+The [virtual agent](assets/android-virtual-agent.webp) and [Track](assets/android-track.webp) screenshots come from the connected Android phone. The transcript is hidden and the selected week has no entries. The project team supplied the [smartwatch photo](assets/watch.jpg). The [weekly overview](assets/dashboard-week.webp) and [study overview](assets/dashboard-study.webp) show the project’s researcher dashboard running locally with fictional data. The dashboard examples use no live study records. Keep these captions with the screenshots if the gallery changes.
 
 ## Illustration
 
