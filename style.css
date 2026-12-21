@@ -284,6 +284,7 @@ output {min-width: 2.6em; text-align: center}
 .viewer .screen-shot img {background: #edf3f0}
 dialog:has(.phone-shot:not([hidden])) {width: min(480px,94vw)}
 .viewer .phone-shot img {max-height: 72dvh}
+.viewer .phone-shot iframe {border: 0; width: 100%; height: 72dvh; min-height: 0}
 .viewer:has(.screen-shot:not([hidden])) {padding-top: 60px}
 .viewer:has(.screen-shot:not([hidden])) .close {top: 8px}
 @media (max-width: 720px) {

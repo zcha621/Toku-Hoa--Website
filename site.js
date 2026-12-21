@@ -55,7 +55,7 @@ function showSlide(n) {
   const source = gallery.querySelector('.controls a');
   if (!source.dataset.original) source.dataset.original = source.getAttribute('href');
   const screenshot = slides[index].classList.contains('screen-shot');
-  source.href = screenshot ? slides[index].querySelector('img').src : source.dataset.original;
+  source.href = screenshot ? slides[index].querySelector('img, iframe').src : source.dataset.original;
   source.textContent = screenshot ? 'Open full size' : 'University of Auckland';
   source.target = screenshot ? '_blank' : '_self';
   source.rel = 'noopener';

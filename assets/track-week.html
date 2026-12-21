@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track · An example week with Sam | Tōku Hoa</title>
+  <style>
+    @font-face {font-family: dm-sans; src: url("fonts/dm-sans-latin.woff2") format("woff2")}
+    * {box-sizing: border-box}
+    body {margin: 0; display: grid; place-items: center; min-height: 100dvh; background: #edf3f0; font-family: dm-sans, sans-serif; color: #231f4c}
+    main {
+      width: min(100vw, 46.15385dvh);
+      aspect-ratio: 1080/2340;
+      background: white url("android-track.webp") center / 100% 100% no-repeat;
+      container-type: inline-size;
+      position: relative;
+    }
+    /* Keep the Android header and navigation around the example data. */
+    section {position: absolute; inset: 12% 0 14.5%; padding: 5cqw 6cqw; background: white}
+    h1, h2, p {margin: 0}
+    h1 {text-align: center; font-size: 5cqw; letter-spacing: -.04em}
+    .hint {font-size: 3.8cqw; text-align: center; margin-top: 1.6cqw; color: #54506b}
+    .week {display: grid; grid-template-columns: repeat(7,1fr); margin: 6cqw 0 4cqw; border-bottom: .25cqw solid #c8c9cc}
+    button {padding: 0; background: none; color: inherit; border: 0; font: inherit; cursor: pointer; touch-action: manipulation}
+    button:focus-visible {outline: .6cqw solid #08756a; outline-offset: .4cqw}
+    .weekday {display: block; font-size: 3.1cqw; color: #66617d; font-weight: 600; text-transform: uppercase}
+    .date {margin: 1.1cqw auto 0; border: .25cqw solid #f3c492; width: 9.6cqw; height: 9.6cqw; display: grid; place-items: center; border-radius: 50%; font-size: 4.2cqw}
+    button:hover .date {background: #fff2e4}
+    button[aria-pressed="true"] .date {color: white; background: #091923; border-color: #091923; font-weight: 700}
+    .bar {display: flex; flex-direction: column-reverse; align-items: center; height: 32cqw}
+    .entry {width: 8.8cqw; height: 6cqw}
+    .face {font: 4.4cqw/1.6 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+    .logs {display: flex; gap: 2cqw; align-items: center; justify-content: center; flex-wrap: wrap; font-size: 3.5cqw; font-weight: 600}
+    .logs span {display: flex; align-items: center; gap: 1cqw}
+    .logs i {height: 2.5cqw; width: 2.5cqw; border-radius: 50%}
+    article {padding: 4.4cqw; margin-top: 6cqw; border: .3cqw solid #cfd3d6; border-radius: 5cqw; background: #f5f6f8}
+    .day {font-size: 3cqw; text-transform: uppercase; font-weight: 700; letter-spacing: .06em; color: #495565}
+    h2 {font-size: 5.2cqw; letter-spacing: -.035em; margin: .6cqw 0 2cqw}
+    .summary {font-size: 4.4cqw; line-height: 1.35; color: #353152; text-wrap: pretty}
+    .note {position: absolute; bottom: 4cqw; width: 88%; font-size: 3.35cqw; text-align: center; color: #55516a}
+    /* In short gallery windows, give the calendar the full frame. */
+    @media (max-height: 680px) {
+      main {width: min(100vw, 62dvh); aspect-ratio: 1 / 1.58; background: white}
+      section {inset: 0}
+    }
+    @media (max-height: 320px) and (min-aspect-ratio: 5/4) {
+      main {width: min(100vw, 228dvh); aspect-ratio: 2.28}
+      section {padding: 1.6cqw; display: grid; grid-template-columns: 1fr 1fr; gap: 0 3cqw}
+      h1 {font-size: 3.5cqw}
+      .hint, .logs {font-size: 2.7cqw; margin: 0}
+      .week {grid-column: 1; margin: 1cqw 0}
+      .weekday {font-size: 2.2cqw}
+      .date {width: 5.7cqw; height: 5.7cqw; font-size: 3cqw}
+      .bar {height: 19cqw}
+      .entry {height: 3.5cqw; width: 5cqw}
+      .face {font-size: 3cqw}
+      [aria-live] {grid-column: 2; grid-row: 1 / 4}
+      article {padding: 2cqw; margin-top: 1cqw; border-radius: 2cqw}
+      .day {font-size: 2cqw}
+      h2 {font-size: 3.4cqw; margin: 0 0 .5cqw}
+      .summary {font-size: 2.72cqw; line-height: 1.23}
+      .note {display: none}
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="Interactive Track example">
+    <section>
+      <h1>20 Oct – 26 Oct</h1>
+      <p class="hint">Choose a day to see your check-ins</p>
+      <div class="week" role="group" aria-label="Daily mood check-ins"></div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="logs"></div>
+        <article>
+          <p class="day"></p>
+          <h2>Daily Summary</h2>
+          <p class="summary"></p>
+        </article>
+      </div>
+      <p class="note">Example week · Fictional check-ins and conversations</p>
+    </section>
+  </main>
+  <script>
+    // Mood families and colours follow the Android app's MoodWheelData.
+    const moods = {
+      Tired: ['#59bdae', '😞'],
+      Anxious: ['#24b5bf', '😨'],
+      Frustrated: ['#7772b8', '😡'],
+      Sad: ['#d98291', '😢'],
+      Happy: ['#e58970', '😊'],
+      Surprised: ['#f0a83e', '😲']
+    };
+    const week = [
+      ['Tuesday', ['Anxious', 'Anxious', 'Happy'], 'You told Sam you were nervous about a class talk. You agreed to practise the opening with a friend.'],
+      ['Wednesday', ['Tired', 'Tired'], 'You told Sam you stayed up late rehearsing. You decided to put your notes away after dinner tonight.'],
+      ['Thursday', ['Tired', 'Happy', 'Happy', 'Happy'], 'You told Sam a friend listened to your talk over lunch. Saying it out loud helped you spot where to slow down.'],
+      ['Friday', ['Frustrated', 'Frustrated', 'Happy'], 'You and Sam talked about losing your place during practice. You decided to put three key points on a cue card.'],
+      ['Saturday', ['Sad', 'Sad'], 'You told Sam you missed your family after a busy week. You made a plan to call your sister after breakfast.'],
+      ['Sunday', ['Happy', 'Surprised', 'Surprised'], 'You told Sam your sister offered to be your practice audience. You tried the talk again and finished on time.'],
+      ['Monday', ['Anxious', 'Happy', 'Happy', 'Happy'], 'You told Sam you felt nervous before your class talk. When Sam asked what helped, you said a friend in the front row made you smile.']
+    ];
+    const calendar = document.querySelector('.week');
+    function selectDay(button, date, counts, summary) {
+      for (const day of calendar.children) day.setAttribute('aria-pressed', String(day === button));
+      document.querySelector('.day').textContent = date;
+      document.querySelector('.summary').textContent = summary;
+      const logs = document.querySelector('.logs');
+      logs.replaceChildren();
+      for (const [mood, count] of counts) {
+        const label = document.createElement('span');
+        const dot = document.createElement('i');
+        dot.style.background = moods[mood][0];
+        label.append(dot, mood + ' × ' + count);
+        logs.append(label);
+      }
+    }
+    week.forEach(([name, entries, summary], i) => {
+      const date = name + ' ' + (20 + i) + ' October';
+      const counts = new Map();
+      const day = document.createElement('button');
+      day.innerHTML = '<span class="weekday">' + name.slice(0, 3) + '</span><span class="date">' + (20 + i) + '</span><span class="bar" aria-hidden="true"></span>';
+      const bar = day.querySelector('.bar');
+      for (const mood of entries) {
+        counts.set(mood, (counts.get(mood) || 0) + 1);
+        const segment = document.createElement('span');
+        segment.className = 'entry';
+        segment.style.background = moods[mood][0];
+        bar.append(segment);
+      }
+      const topMood = [...counts].sort((a, b) => b[1] - a[1])[0][0];
+      const face = document.createElement('span');
+      face.className = 'face';
+      face.textContent = moods[topMood][1];
+      bar.append(face);
+      day.setAttribute('aria-label', date + ', ' + entries.length + ' check-ins, mostly ' + topMood);
+      day.addEventListener('click', () => selectDay(day, date, counts, summary));
+      calendar.append(day);
+    });
+    calendar.lastElementChild.click();
+  </script>
+</body>
+</html>
