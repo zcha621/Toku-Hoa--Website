@@ -140,10 +140,13 @@ details[open] summary::after {content: '−'}
 .member-links {text-align: center}
 .member-links > a:first-child {display: block}
 .member-links .thesis-link {display: inline-block; margin-top: .35em; color: var(--teal); font-weight: 650; text-decoration: underline}
-.people :is(img,.initials) {border-radius: 50%; margin: 0 auto 1.25em; width: min(74%,175px); height: auto; aspect-ratio: 1; transition: transform .25s}
-.people .initials {display: grid; place-items: center; background: #e8f3ed; color: var(--teal)}
-.people .initials span {font: 500 3em/1 fraunces,serif}
-.people a:hover :is(img,.initials) {transform: translateY(-5px)}
+.people :is(img,.portrait-crop) {border-radius: 50%; margin: 0 auto 1.25em; width: min(74%,175px); height: auto; aspect-ratio: 1; transition: transform .25s}
+.people .portrait-crop {display: block; overflow: hidden}
+.people .portrait-crop img {width: 100%; margin: 0; border-radius: 0}
+/* Frame the person in the white scarf on the left. */
+.portrait-crop img[src$="stephanie-shankar.jpg"] {transform: scale(2.15); transform-origin: left 33%}
+.portrait-crop img[src$="ethan-hicks.jpg"] {transform: scale(1.55); transform-origin: 57% 24%}
+.people a:hover > :is(img,.portrait-crop) {transform: translateY(-5px)}
 .people a:hover h3,.papers a:hover h3 {color: var(--teal); text-decoration: underline; text-underline-offset: .2em}
 .people h3 {font-size: 1.18em; margin-bottom: .35em}
 .people .icon {width: .83em; margin-left: 3px; color: var(--teal); vertical-align: -.2em}
@@ -250,7 +253,7 @@ output {min-width: 2.6em; text-align: center}
   .topics svg {position: static; width: 44px; margin-bottom: .4em}
   .study {padding-top: 2em; gap: 14px}
   .people {grid-template-columns: 1fr 1fr; gap: 2.2em 1em; margin-top: 2em}
-  .people :is(img,.initials) {width: 85%}
+  .people :is(img,.portrait-crop) {width: 85%}
   .people a {font-size: 14px; line-height: 1.45; overflow-wrap: anywhere}
   .people h3 {font-size: 16px}
   .people small {margin-top: .4em}
